@@ -63,6 +63,13 @@ export default function Header() {
           >
             About
           </Link>
+          <Link
+            to="/hello-rsc"
+            className="nav-link"
+            activeProps={{ className: "nav-link is-active" }}
+          >
+            RSC Demo
+          </Link>
           <a
             href="https://tanstack.com/start/latest/docs/framework/react/overview"
             className="nav-link"
